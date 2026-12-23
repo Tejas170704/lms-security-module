@@ -90,6 +90,13 @@ All endpoints require an ADMIN access token.
 | POST | `/api/courses` | INSTRUCTOR, ADMIN |
 | DELETE | `/api/courses/{id}` | ADMIN |
 
+### 4. User Profile API
+
+| Method | Endpoint | Description | Authentication |
+|---|---|---|---|
+| GET | `/api/me` | Retrieve current authenticated user details | Access token |
+
+
 ### Authentication Header
 
 For protected endpoints, use:
@@ -292,15 +299,15 @@ Run the test suite using:
 
 ### Prerequisites
 
-- Java JDK 21 or compatible runtime.
-- MySQL Server.
+- JDK 21 or a compatible newer JDK.
+- MySQL Server 8.0 or later.
 - Maven (or the included Maven Wrapper).
 - IDE such as VS Code or Eclipse.
 
 ### Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Tejas170704/lms-security-module.git
 cd lms-security-module
 ```
 
